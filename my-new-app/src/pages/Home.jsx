@@ -10,7 +10,7 @@ function Home(){
 
     const fetchMovies = async(query)=>{
         setLoading(true)
-        const res = await fetch(`http://www.omdbapi.com/?apikey=d773eb98&s=${query}`)
+        const res = await fetch(`https://www.omdbapi.com/?apikey=d773eb98&s=${query}`)
         const data = await res.json();
         console.log(data)
         SetMovies(data.Search || [])
