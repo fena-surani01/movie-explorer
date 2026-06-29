@@ -10,7 +10,7 @@ function MovieDetail(){
     const  getMovie =  async() => {
         setLoading(true)
 
-        const res = await fetch(`http://www.omdbapi.com/?apikey=d773eb98&i=${id}`)
+        const res = await fetch(`https://www.omdbapi.com/?apikey=d773eb98&i=${id}`)
         const data = await res.json();
         setMovies(data)
         setLoading(false)
